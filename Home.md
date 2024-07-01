@@ -2,7 +2,7 @@
 
 Seja bem-vindo a avaliação para desenvolvedor backend Pleno da Stallos Tecnologia.
 
-Esta avaliação tem por objetivo, avaliar sua capacidade como desenvolvedor de abstrair e implementar uma solução backend utilizando os melhores padrões de escrita de códigos aplicando conceitos de SOLID e Clean Code.
+Esta tem por objetivo, avaliar sua capacidade como desenvolvedor de abstrair e implementar uma solução backend utilizando os melhores padrões de escrita de códigos aplicando conceitos de SOLID e Clean Code.
 
 Nesta aplicação você deverá:
 1. Criar um Banco de Dados SQLServer para armazenar dados de pessoas Fisicas e Juridicas;

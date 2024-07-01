@@ -4,3 +4,4 @@
 [4. Camda Infrastructure](https://github.com/StallosTecnologia/dot-net-pleno/wiki/4.-Camada-Infrastructure);<br>
 [5. Camada Application](https://github.com/StallosTecnologia/dot-net-pleno/wiki/5.-Camada-Application);<br>
 [6. Camada API](https://github.com/StallosTecnologia/dot-net-pleno/wiki/6.-API);<br>
+[7. Entrega](https://github.com/StallosTecnologia/dot-net-pleno/wiki/7.-Entrega)

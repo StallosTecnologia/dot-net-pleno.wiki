@@ -5,7 +5,7 @@ Seja bem-vindo a avaliação para desenvolvedor backend Pleno da Stallos Tecnolo
 Esta tem por objetivo, avaliar sua capacidade como desenvolvedor de abstrair e implementar uma solução backend utilizando os melhores padrões de escrita de códigos, aplicando conceitos de SOLID e Clean Code.
 
 Nesta aplicação o candidato deverá:
-1. Criar um Banco de Dados SQL Server para armazenar dados de pessoas Fisicas e Juridicas;
+1. Criar um Banco de Dados SQL Server para armazenar dados de pessoas Físicas e Jurídicas;
 2. Criar uma API Restfull para manipulação dos dados;
 3. Consumir uma API Restfull de Listas Públicas.
 

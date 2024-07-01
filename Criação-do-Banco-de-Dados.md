@@ -1,0 +1,24 @@
+Criar um banco de dados SQL Server com as seguintes tabelas:
+
+TB_TIPO_PESSOA
+* ID;
+* TIPO (PF E PJ);
+
+TB_PESSOA
+* ID;
+* ID_TIPO_PESSOA;
+* NOME;
+* DOCUMENTO (UNIQUE).
+
+TB_ENDERECO
+* ID;
+* CEP;
+* LOGRADOURO;
+* NUMERO;
+* BAIRRO;
+* CIDADE;
+* UF.
+
+TB_PESSOA_ENDERECO:
+* ID_PESSOA;
+* ID_ENDERECO.

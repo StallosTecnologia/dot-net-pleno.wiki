@@ -9,6 +9,6 @@ Nesta aplicação o candidato deverá:
 2. Criar uma API Restfull para manipulação dos dados;
 3. Consumir uma API Restfull de Listas Públicas.
 
-Os detalhes estarão melhor descrito em cada uma das [Etapas](https://github.com/StallosTecnologia/dot-net-pleno/wiki/Etapas).
+Os detalhes estarão descritos em cada uma das [Etapas](https://github.com/StallosTecnologia/dot-net-pleno/wiki/Etapas).
 
 Boa Sorte!

@@ -9,6 +9,6 @@ Nesta aplicação você deverá:
 2. Criar uma API Restfull para manipulação dos dados;
 3. Consumir uma API Restfull de Listas Públicas.
 
-Os detalhes de cada etapa estará melhor descrito em cada uma das [Etapas](https://github.com/StallosTecnologia/dot-net-pleno/wiki/Etapas).
+Os detalhes estará melhor descrito em cada uma das [Etapas](https://github.com/StallosTecnologia/dot-net-pleno/wiki/Etapas).
 
 Boa Sorte!
